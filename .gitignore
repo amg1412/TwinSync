@@ -1,0 +1,34 @@
+node_modules/
+.env*
+coverage/
+.forge/
+*.log
+
+# Credentials and developer-machine configuration
+.aws/
+.ssh/
+.agents/
+.claude/
+.codex/
+.gemini/
+.github/skills/
+.vscode/
+.idea/
+.mcp.json
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Generated assets and build artifacts
+output/
+dist/
+build/
+tmp/
+__pycache__/
+*.pyc
+.DS_Store
