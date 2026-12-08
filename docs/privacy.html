@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How TwinSync processes telemetry, Atlassian content, and diagnostic data.">
+  <title>Privacy Policy · TwinSync</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172b4d; background: #f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-size: 1rem; line-height: 1.75; }
+    header, main, footer { max-width: 850px; margin: auto; padding: 2rem; }
+    header { padding-bottom: 0; }
+    .brand { font-size: 1.25rem; font-weight: 750; text-decoration: none; }
+    main { background: white; border: 1px solid #dce3ec; border-radius: 12px; margin-top: 1.5rem; }
+    h1 { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.2; margin: 0 0 1rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; line-height: 1.4; }
+    a { color: #0052cc; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #0052cc; outline-offset: 4px; }
+    .meta, footer { color: #52627a; }
+    ul { padding-left: 1.4rem; }
+    @media (max-width: 600px) { header, main, footer { padding: 1.25rem; } main { margin: 1rem; } }
+    @media print { body { background: white; } main { border: 0; margin: auto; } }
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="https://github.com/amg1412/TwinSync">TwinSync</a></header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="meta">Effective date: December 8, 2026<br>Maintainer: GitHub user <a href="https://github.com/amg1412">amg1412</a></p>
+    <p>TwinSync is an Atlassian Forge application that connects hardware telemetry with Jira, Jira Service Management, Confluence, Rovo, and Teamwork Graph to support hardware fault triage. This policy describes the app's current data handling and this public policy page.</p>
+
+    <h2>Information the app processes</h2>
+    <ul>
+      <li>Selected Jira or Jira Service Management work-item identifiers and information needed to check access, associate telemetry, and post diagnostic comments.</li>
+      <li>Submitted telemetry, including device identifiers, hardware revisions, batch IDs, firmware versions, error codes, temperatures, sensor readings, and logs.</li>
+      <li>Accessible Confluence page titles, IDs, links, versions, and content retrieved for engineering evidence; linked-page information returned by Teamwork Graph.</li>
+      <li>Compatibility evaluations, diagnosis summaries, evidence references, recommended steps, confidence values, timestamps, snapshot revisions, and comment status.</li>
+    </ul>
+    <p>Logs, documents, and issue content may contain personal or confidential information supplied by users. Do not submit passwords, API keys, access tokens, or unnecessary personal information in telemetry or logs. Demo presets and seeded engineering documents contain synthetic data.</p>
+
+    <h2>Purpose of processing</h2>
+    <p>The app uses this information to display telemetry, evaluate documented compatibility rules, retrieve supporting knowledge, assist Rovo diagnosis, and save results to the relevant work item. When requested, it creates demo Confluence pages or creates a JSM request through the configured ingestion endpoint.</p>
+
+    <h2>Storage and service providers</h2>
+    <p>App-managed telemetry, batch metadata, cached evaluations, and diagnoses are stored in Atlassian Forge KVS. Generated issue comments and seeded pages are stored in Jira, JSM, and Confluence. Rovo processes retrieved context to generate AI-assisted explanations.</p>
+    <p>TwinSync does not operate a separate external application database and does not directly call external LLM APIs. Atlassian operates the underlying services and may use its own service providers under its applicable terms. See <a href="https://www.atlassian.com/legal/privacy-policy">Atlassian's Privacy Policy</a> and <a href="https://www.atlassian.com/legal/sub-processors">subprocessor information</a>.</p>
+
+    <h2>Permissions and access</h2>
+    <p>Interactive issue and documentation requests run using the current user's Atlassian access. Simulation and diagnosis operations check the relevant issue permissions. The optional gateway webhook operates as the app and requires a configured authentication token and project allowlist. Administrators should keep gateway credentials confidential and restrict device integrations appropriately.</p>
+    <p>Saved results follow the visibility of the destination Atlassian product. Ordinary Jira issues receive comments; JSM requests receive internal notes when the user has the required access. Knowledge pages created by the seeder inherit their Confluence space's access configuration.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>The current app does not automatically expire telemetry or diagnosis records. Replacing a snapshot does not necessarily delete historical diagnosis records. Forge-hosted data is subject to Atlassian's storage lifecycle, including its uninstall retention rules.</p>
+    <p>Uninstalling TwinSync does not itself delete Jira comments, JSM requests, or Confluence pages created by the app. Authorized users or administrators can manage those records in their respective products. Contact the maintainer for questions about app-managed data, access, correction, or deletion; available actions depend on the relevant site, permissions, and platform capabilities.</p>
+
+    <h2>Advertising and sale of data</h2>
+    <p>TwinSync does not sell customer data or use it for advertising. This policy page contains no application analytics scripts, advertising integrations, or tracking pixels.</p>
+
+    <h2>This website</h2>
+    <p>This page is hosted on GitHub Pages. GitHub may process connection and technical information to operate and secure its hosting service. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>.</p>
+
+    <h2>Contact</h2>
+    <p>For support or privacy questions, use <a href="https://github.com/amg1412/TwinSync/issues">TwinSync's GitHub Issues page</a>. Issues are public: do not post personal information, private logs, credentials, or confidential incident details. For a sensitive request, ask the maintainer to arrange an appropriate private contact channel before sharing details.</p>
+
+    <h2>Policy updates</h2>
+    <p>This page will be updated when the app's data-handling practices change. The effective date identifies the current published policy.</p>
+  </main>
+  <footer> TwinSync · <a href="https://github.com/amg1412/TwinSync">Source code</a> · <a href="https://github.com/amg1412/TwinSync/issues">Support</a></footer>
+</body>
+</html>
